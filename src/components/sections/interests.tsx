@@ -28,8 +28,8 @@ export function InterestsSection(props: { id: string }) {
             <motion.div key={index} variants={cardVariants}>
               <Card className="text-center transition-all duration-300 hover:shadow-lg hover:-translate-y-2 h-full">
                 <CardHeader className="items-center">
-                  <div className="p-4 bg-accent/20 rounded-full mb-4">
-                    <Icon className="h-8 w-8 text-accent" />
+                  <div className="p-4 bg-primary/10 rounded-full mb-4">
+                    <Icon className="h-8 w-8 text-primary" />
                   </div>
                   <CardTitle>{interest.name}</CardTitle>
                 </CardHeader>
