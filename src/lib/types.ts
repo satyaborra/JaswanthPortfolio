@@ -29,6 +29,18 @@ export type EducationItem = {
   description: string;
 };
 
+export type Skill = {
+    name: string;
+    proficiency?: number;
+    description?: string;
+    icon?: LucideIcon;
+}
+
+export type SkillCategory = {
+    name: string;
+    skills: Skill[];
+}
+
 export type Project = {
   name: string;
   description: string;

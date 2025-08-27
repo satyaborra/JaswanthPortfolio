@@ -1,4 +1,4 @@
-import type { ContactInfo, HistoryItem, EducationItem, Project, Award, Interest } from './types';
+import type { ContactInfo, HistoryItem, EducationItem, Project, Award, Interest, Skill, SkillCategory } from './types';
 import { Mail, Linkedin, Github, Code, Gamepad2, Plane, CookingPot } from 'lucide-react';
 
 export const aboutData = {
@@ -46,6 +46,25 @@ export const educationData: EducationItem[] = [
     description: 'Dean\'s List for all semesters. President of the coding club, organizing hackathons and workshops.'
   }
 ];
+
+export const skillCategories: SkillCategory[] = [
+    {
+      name: 'Backend',
+      skills: [
+        { name: 'Java 8+', proficiency: 80 },
+        { name: 'Python 3.x', proficiency: 60 },
+        { name: 'SpringBoot', proficiency: 60 },
+        { name: 'Redis', proficiency: 70 },
+        { name: 'MySQL', proficiency: 80 },
+        { name: 'MongoDB', proficiency: 50 },
+        { name: 'Docker', proficiency: 60 },
+      ]
+    },
+];
+
+export const featuredSkills: Skill[] = [
+    { name: 'REST APIs', description: 'I can build API services!' },
+]
 
 export const projectsData: Project[] = [
   {
