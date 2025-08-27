@@ -17,7 +17,7 @@ export function Header({ sections, activeSection }: HeaderProps) {
         <div className="flex items-center justify-between h-16">
           <a href="#" className="flex items-center gap-2 text-xl font-bold text-primary">
             <Code className="h-6 w-6" />
-            <span>Satya Portfolio</span>
+            <span>Jaswanth satya</span>
           </a>
           <div className="flex items-center gap-4">
             <nav className="hidden md:flex md:space-x-8">

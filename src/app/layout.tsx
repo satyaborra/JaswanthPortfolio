@@ -7,7 +7,7 @@ const inter = Inter({ subsets: ['latin'], variable: '--font-sans' });
 const spaceGrotesk = Space_Grotesk({ subsets: ['latin'], variable: '--font-headline' });
 
 export const metadata: Metadata = {
-  title: 'Satya Portfolio',
+  title: 'Jaswanth satya',
   description: "The Professional Developer Portfolio of Jaswanth Satya Borra",
 };
 
