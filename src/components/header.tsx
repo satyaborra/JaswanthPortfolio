@@ -3,6 +3,7 @@
 import type { Section } from '@/lib/types';
 import { cn } from '@/lib/utils';
 import { Code } from 'lucide-react';
+import { ThemeToggle } from './theme-toggle';
 
 interface HeaderProps {
   sections: Section[];
@@ -18,24 +19,27 @@ export function Header({ sections, activeSection }: HeaderProps) {
             <Code className="h-6 w-6" />
             <span>Satya Portfolio</span>
           </a>
-          <nav className="hidden md:flex md:space-x-8">
-            {sections.map((section) => (
-              <a
-                key={section.id}
-                href={`#${section.id}`}
-                className={cn(
-                  'text-sm font-medium transition-colors relative',
-                  activeSection === section.id
-                    ? 'text-primary'
-                    : 'text-foreground/60 hover:text-primary/80',
-                  'after:absolute after:bottom-[-4px] after:left-0 after:h-[2px] after:w-full after:bg-primary after:transition-transform after:duration-300',
-                  activeSection === section.id ? 'after:scale-x-100' : 'after:scale-x-0'
-                )}
-              >
-                {section.label}
-              </a>
-            ))}
-          </nav>
+          <div className="flex items-center gap-4">
+            <nav className="hidden md:flex md:space-x-8">
+              {sections.map((section) => (
+                <a
+                  key={section.id}
+                  href={`#${section.id}`}
+                  className={cn(
+                    'text-sm font-medium transition-colors relative',
+                    activeSection === section.id
+                      ? 'text-primary'
+                      : 'text-foreground/60 hover:text-primary/80',
+                    'after:absolute after:bottom-[-4px] after:left-0 after:h-[2px] after:w-full after:bg-primary after:transition-transform after:duration-300',
+                    activeSection === section.id ? 'after:scale-x-100' : 'after:scale-x-0'
+                  )}
+                >
+                  {section.label}
+                </a>
+              ))}
+            </nav>
+            <ThemeToggle />
+          </div>
         </div>
       </div>
     </header>
