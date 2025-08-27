@@ -1,0 +1,55 @@
+import Image from 'next/image';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { SectionWrapper } from '@/components/section-wrapper';
+import { aboutData, contactData } from '@/lib/data';
+import { Separator } from '@/components/ui/separator';
+
+export function AboutSection(props: { id: string }) {
+  return (
+    <SectionWrapper id={props.id}>
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12">
+        <div className="flex flex-col items-center md:items-start text-center md:text-left md:col-span-2">
+          <h1 className="text-4xl font-bold tracking-tight text-primary sm:text-5xl lg:text-6xl font-headline">
+            {aboutData.name}
+          </h1>
+          <p className="mt-4 text-lg text-foreground/80 sm:text-xl">
+            {aboutData.title}
+          </p>
+          <p className="mt-6 text-base text-foreground/70 max-w-2xl">
+            {aboutData.bio}
+          </p>
+          <div className="mt-8 w-full">
+            <Separator />
+            <ul className="mt-8 space-y-4 text-sm text-foreground/70">
+              {contactData.map((item) => {
+                const Icon = item.icon;
+                return (
+                  <li key={item.label} className="flex items-center gap-4">
+                    <Icon className="h-5 w-5 text-primary" />
+                    <a href={item.href} className="hover:text-primary transition-colors">
+                      {item.value}
+                    </a>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
+        </div>
+        <div className="flex justify-center items-start">
+          <div className="relative h-64 w-64 md:h-80 md:w-80">
+            <Image
+              src="https://picsum.photos/400/400"
+              alt={aboutData.name}
+              width={400}
+              height={400}
+              data-ai-hint="professional headshot"
+              className="rounded-full object-cover shadow-lg border-4 border-card"
+            />
+             <div className="absolute -bottom-2 -right-2 h-20 w-20 bg-accent rounded-full -z-10 shadow-md"></div>
+             <div className="absolute -top-2 -left-2 h-16 w-16 bg-primary/20 rounded-full -z-10"></div>
+          </div>
+        </div>
+      </div>
+    </SectionWrapper>
+  );
+}
