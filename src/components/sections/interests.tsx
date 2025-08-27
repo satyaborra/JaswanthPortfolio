@@ -10,7 +10,7 @@ export function InterestsSection(props: { id: string }) {
         {interestsData.map((interest, index) => {
           const Icon = interest.icon;
           return (
-            <Card key={index} className="text-center">
+            <Card key={index} className="text-center transition-all duration-300 hover:shadow-lg hover:-translate-y-2">
               <CardHeader className="items-center">
                 <div className="p-4 bg-accent/20 rounded-full mb-4">
                   <Icon className="h-8 w-8 text-accent" />

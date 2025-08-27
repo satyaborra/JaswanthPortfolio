@@ -9,14 +9,14 @@ export function AboutSection(props: { id: string }) {
     <SectionWrapper id={props.id}>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
         <div className="flex justify-center items-start md:order-last">
-          <div className="relative h-64 w-64 md:h-80 md:w-80">
+          <div className="relative h-64 w-64 md:h-80 md:w-80 group">
             <Image
               src="https://picsum.photos/400/400"
               alt={aboutData.name}
               width={400}
               height={400}
               data-ai-hint="professional headshot"
-              className="rounded-full object-cover shadow-lg border-4 border-card"
+              className="rounded-full object-cover shadow-lg border-4 border-card transition-transform duration-300 group-hover:scale-105 group-hover:rotate-3"
             />
             <div className="absolute -bottom-2 -right-2 h-20 w-20 bg-primary/20 rounded-full -z-10 shadow-md animate-pulse"></div>
             <div className="absolute -top-2 -left-2 h-16 w-16 bg-accent rounded-full -z-10 animate-pulse delay-75"></div>
@@ -40,7 +40,7 @@ export function AboutSection(props: { id: string }) {
                 return (
                   <li key={item.label} className="flex items-center gap-4">
                     <Icon className="h-5 w-5 text-primary" />
-                    <a href={item.href} className="hover:text-primary transition-colors">
+                    <a href={item.href} className="hover:text-primary transition-colors duration-300">
                       {item.value}
                     </a>
                   </li>

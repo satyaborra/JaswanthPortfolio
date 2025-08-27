@@ -42,14 +42,14 @@ export function ShowcaseSection(props: { id: string }) {
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-8">
             {filteredProjects.map((project, index) => (
-              <Card key={index} className="overflow-hidden group bg-secondary/20 border-primary/20">
-                <div className="relative h-48 w-full">
+              <Card key={index} className="overflow-hidden group bg-secondary/20 border-primary/20 transition-all duration-300 hover:shadow-xl hover:-translate-y-2">
+                <div className="relative h-48 w-full overflow-hidden">
                   <Image
                     src={project.image}
                     alt={project.name}
                     fill
                     data-ai-hint={project.imageHint}
-                    className="object-cover transition-transform duration-300 group-hover:scale-105"
+                    className="object-cover transition-transform duration-500 ease-in-out group-hover:scale-110"
                   />
                 </div>
                 <CardHeader>
@@ -72,7 +72,7 @@ export function ShowcaseSection(props: { id: string }) {
         <TabsContent value="awards" className="mt-10">
             <div className="space-y-6 max-w-2xl mx-auto">
                 {awardsData.map((award, index) => (
-                    <Card key={index} className="bg-secondary/20 border-primary/20">
+                    <Card key={index} className="bg-secondary/20 border-primary/20 transition-all duration-300 hover:shadow-md hover:bg-secondary/30 hover:-translate-y-1">
                         <CardHeader>
                             <CardTitle>{award.name}</CardTitle>
                             <CardDescription>{award.issuer} - {award.date}</CardDescription>
@@ -84,7 +84,7 @@ export function ShowcaseSection(props: { id: string }) {
         <TabsContent value="certifications" className="mt-10">
             <div className="space-y-6 max-w-2xl mx-auto">
                 {certificationsData.map((cert, index) => (
-                     <Card key={index} className="bg-secondary/20 border-primary/20">
+                     <Card key={index} className="bg-secondary/20 border-primary/20 transition-all duration-300 hover:shadow-md hover:bg-secondary/30 hover:-translate-y-1">
                         <CardHeader>
                             <CardTitle>{cert.name}</CardTitle>
                             <CardDescription>{cert.issuer} - {cert.date}</CardDescription>

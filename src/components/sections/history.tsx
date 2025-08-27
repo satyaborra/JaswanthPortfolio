@@ -14,8 +14,8 @@ export function HistorySection(props: { id: string }) {
           </h3>
           <div className="relative flex flex-col gap-8 border-l-2 border-primary/20 pl-6 after:absolute after:bg-primary after:h-4 after:w-1 after:-left-[1.5px]">
             {experienceData.map((item, index) => (
-              <div key={index} className="relative">
-                <div className="absolute -left-[31px] top-1.5 h-4 w-4 rounded-full bg-primary border-4 border-secondary/20"></div>
+              <div key={index} className="relative p-4 rounded-lg transition-all duration-300 hover:bg-background/10 hover:shadow-md">
+                <div className="absolute -left-[31px] top-5 h-4 w-4 rounded-full bg-primary border-4 border-secondary/20"></div>
                 <p className="text-sm text-muted-foreground">{item.date}</p>
                 <h4 className="font-semibold text-lg mt-1">{item.role}</h4>
                 <p className="text-base text-primary/90">{item.company}</p>
@@ -31,8 +31,8 @@ export function HistorySection(props: { id: string }) {
           </h3>
           <div className="relative flex flex-col gap-8 border-l-2 border-primary/20 pl-6 after:absolute after:bg-primary after:h-4 after:w-1 after:-left-[1.5px]">
             {educationData.map((item, index) => (
-              <div key={index} className="relative">
-                 <div className="absolute -left-[31px] top-1.5 h-4 w-4 rounded-full bg-primary border-4 border-secondary/20"></div>
+              <div key={index} className="relative p-4 rounded-lg transition-all duration-300 hover:bg-background/10 hover:shadow-md">
+                 <div className="absolute -left-[31px] top-5 h-4 w-4 rounded-full bg-primary border-4 border-secondary/20"></div>
                 <p className="text-sm text-muted-foreground">{item.date}</p>
                 <h4 className="font-semibold text-lg mt-1">{item.degree}</h4>
                 <p className="text-base text-primary/90">{item.institution}</p>
