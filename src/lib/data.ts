@@ -51,19 +51,27 @@ export const skillCategories: SkillCategory[] = [
     {
       name: 'Backend',
       skills: [
-        { name: 'Java 8+', proficiency: 80 },
-        { name: 'Python 3.x', proficiency: 60 },
-        { name: 'SpringBoot', proficiency: 60 },
-        { name: 'Redis', proficiency: 70 },
-        { name: 'MySQL', proficiency: 80 },
-        { name: 'MongoDB', proficiency: 50 },
-        { name: 'Docker', proficiency: 60 },
+        { name: 'Java', proficiency: 60 },
+        { name: 'C++', proficiency: 80 },
+        { name: 'Python', proficiency: 75 },
+        { name: 'MySQL', proficiency: 75 },
+        { name: 'Node.js', proficiency: 60 },
+        { name: 'Flask', proficiency: 60 },
       ]
     },
+    {
+      name: 'Frontend',
+      skills: [
+        { name: 'HTML', proficiency: 65 },
+        { name: 'CSS', proficiency: 65 },
+        { name: 'JavaScript', proficiency: 70 },
+        { name: 'React.js', proficiency: 70 },
+      ]
+    }
 ];
 
 export const featuredSkills: Skill[] = [
-    { name: 'REST APIs', description: 'I can build API services!' },
+    { name: 'Full-Stack Development', description: 'Building robust and scalable applications from end to end.' },
 ]
 
 export const projectsData: Project[] = [
