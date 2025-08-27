@@ -11,7 +11,7 @@ export function AboutSection(props: { id: string }) {
         <div className="flex justify-center items-start md:order-last">
           <div className="relative h-64 w-64 md:h-80 md:w-80 group">
             <Image
-              src="/images/profile.jpg"
+              src="https://iili.io/K2kPZV2.jpg"
               alt={aboutData.name}
               width={400}
               height={400}
