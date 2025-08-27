@@ -8,10 +8,10 @@ export const aboutData = {
 };
 
 export const contactData: ContactInfo[] = [
-  { icon: Mail, label: 'Email', value: 'jaswanth.satya@email.com', href: 'mailto:jaswanth.satya@email.com' },
+  { icon: Mail, label: 'Email', value: 'jaswanthsatya009@gmail.com', href: 'mailto:jaswanthsatya009@gmail.com' },
   { icon: Phone, label: 'Phone', value: '+1 (555) 123-4567', href: 'tel:+15551234567' },
-  { icon: Linkedin, label: 'LinkedIn', value: 'linkedin.com/in/jsborra', href: 'https://www.linkedin.com' },
-  { icon: Github, label: 'GitHub', value: 'github.com/jsborra', href: 'https://github.com' },
+  { icon: Linkedin, label: 'LinkedIn', value: 'linkedin.com/in/jaswanth-satya-borra', href: 'https://www.linkedin.com/in/jaswanth-satya-borra-a84a81315?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app' },
+  { icon: Github, label: 'GitHub', value: 'github.com/satyaborra', href: 'https://github.com/satyaborra' },
 ];
 
 export const experienceData: HistoryItem[] = [
