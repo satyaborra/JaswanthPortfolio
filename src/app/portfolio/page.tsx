@@ -11,8 +11,9 @@ import { HistorySection } from '@/components/sections/history';
 import { ShowcaseSection } from '@/components/sections/showcase';
 import { InterestsSection } from '@/components/sections/interests';
 import { SkillsSection } from '@/components/sections/skills';
+import { ContactSection } from '@/components/sections/contact';
 
-import { User, Briefcase, Star, Heart, Code } from 'lucide-react';
+import { User, Briefcase, Star, Heart, Code, Mail } from 'lucide-react';
 
 const sections: Section[] = [
   { id: 'about', label: 'About', icon: User },
@@ -20,6 +21,7 @@ const sections: Section[] = [
   { id: 'skills', label: 'Skills', icon: Code },
   { id: 'showcase', label: 'Showcase', icon: Star },
   { id: 'interests', label: 'Interests', icon: Heart },
+  { id: 'contact', label: 'Contact', icon: Mail },
 ];
 const sectionIds = sections.map((s) => s.id);
 
@@ -37,6 +39,7 @@ export default function PortfolioPage() {
         <SkillsSection id="skills" />
         <ShowcaseSection id="showcase" />
         <InterestsSection id="interests" />
+        <ContactSection id="contact" />
       </main>
       <BottomNav sections={sections} activeSection={activeSection} />
     </div>
