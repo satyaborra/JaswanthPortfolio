@@ -1,7 +1,7 @@
 'use client';
 
-import { useEffect } from 'react';
-import { useFormState, useFormStatus } from 'react-dom';
+import { useEffect, useActionState } from 'react';
+import { useFormStatus } from 'react-dom';
 import { getKeywordSuggestions, type FormState } from '@/app/actions';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
@@ -28,7 +28,7 @@ function SubmitButton() {
 }
 
 export function KeywordSuggester() {
-  const [state, formAction] = useFormState(getKeywordSuggestions, initialState);
+  const [state, formAction] = useActionState(getKeywordSuggestions, initialState);
   const { toast } = useToast();
 
   useEffect(() => {
