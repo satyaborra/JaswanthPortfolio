@@ -8,6 +8,29 @@ import { ArrowRight } from 'lucide-react';
 export default function WelcomePage() {
   const router = useRouter();
 
+  const containerVariants = {
+    hidden: { opacity: 0 },
+    visible: {
+      opacity: 1,
+      transition: {
+        staggerChildren: 0.3,
+        delayChildren: 0.2,
+      },
+    },
+  };
+
+  const itemVariants = {
+    hidden: { y: 20, opacity: 0 },
+    visible: {
+      y: 0,
+      opacity: 1,
+      transition: {
+        duration: 0.6,
+        ease: 'easeOut',
+      },
+    },
+  };
+
   return (
     <div className="relative flex h-screen w-full flex-col items-center justify-center overflow-hidden bg-background">
       <div className="absolute inset-0 z-0">
@@ -49,21 +72,23 @@ export default function WelcomePage() {
 
       <motion.div
         className="z-10 flex flex-col items-center text-center"
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8, ease: 'easeOut' }}
+        variants={containerVariants}
+        initial="hidden"
+        animate="visible"
       >
-        <h1 className="bg-gradient-to-r from-primary to-violet-400 bg-clip-text text-5xl font-bold text-transparent sm:text-7xl md:text-8xl font-headline">
-          Jaswanth Satya
-        </h1>
-        <p className="mt-4 max-w-xl text-lg text-foreground/70 sm:text-xl">
-          A Full-Stack Developer Crafting Digital Excellence
-        </p>
-        <motion.div
-          initial={{ opacity: 0, scale: 0.8 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.5, delay: 0.5, ease: 'easeOut' }}
+        <motion.h1
+          variants={itemVariants}
+          className="bg-gradient-to-r from-primary to-violet-400 bg-clip-text text-5xl font-bold text-transparent sm:text-7xl md:text-8xl font-headline"
         >
+          Jaswanth Satya
+        </motion.h1>
+        <motion.p
+          variants={itemVariants}
+          className="mt-4 max-w-xl text-lg text-foreground/70 sm:text-xl"
+        >
+          A Full-Stack Developer Crafting Digital Excellence
+        </motion.p>
+        <motion.div variants={itemVariants}>
           <Button
             size="lg"
             className="mt-8 rounded-full px-8 py-6 text-lg font-semibold"
