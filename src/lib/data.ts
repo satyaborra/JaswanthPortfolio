@@ -1,15 +1,14 @@
 import type { ContactInfo, HistoryItem, EducationItem, Project, Award, Interest } from './types';
-import { Mail, Phone, Linkedin, Github, Code, Gamepad2, Plane, CookingPot } from 'lucide-react';
+import { Mail, Linkedin, Github, Code, Gamepad2, Plane, CookingPot } from 'lucide-react';
 
 export const aboutData = {
   name: "Jaswanth Satya Borra",
   title: "Professional Full-Stack Developer",
-  bio: "A passionate and results-driven developer with a knack for building elegant, efficient, and scalable web applications. With a strong foundation in both front-end and back-end technologies, I thrive on turning complex problems into beautiful, intuitive digital experiences.",
+  bio: "Welcome to my digital space! I'm a passionate and results-driven developer with a knack for building elegant, efficient, and scalable web applications. With a strong foundation in both front-end and back-end technologies, I thrive on turning complex problems into beautiful, intuitive digital experiences.",
 };
 
 export const contactData: ContactInfo[] = [
   { icon: Mail, label: 'Email', value: 'jaswanthsatya009@gmail.com', href: 'mailto:jaswanthsatya009@gmail.com' },
-  { icon: Phone, label: 'Phone', value: '+1 (555) 123-4567', href: 'tel:+15551234567' },
   { icon: Linkedin, label: 'LinkedIn', value: 'linkedin.com/in/jaswanth-satya-borra', href: 'https://www.linkedin.com/in/jaswanth-satya-borra-a84a81315?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app' },
   { icon: Github, label: 'GitHub', value: 'github.com/satyaborra', href: 'https://github.com/satyaborra' },
 ];
