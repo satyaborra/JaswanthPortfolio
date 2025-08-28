@@ -31,7 +31,7 @@ export function Header({ sections, activeSection }: HeaderProps) {
                       ? 'text-primary'
                       : 'text-foreground/60 hover:text-primary/80',
                     'after:absolute after:bottom-[-4px] after:left-0 after:h-[2px] after:w-full after:bg-primary after:transition-transform after:duration-300',
-                    activeSection === section.id ? 'after:scale-x-100' : 'after:scale-x-0'
+                    activeSection === section.id ? 'after:scale-x-100' : 'after:scale-x-0 hover:after:scale-x-100'
                   )}
                 >
                   {section.label}
