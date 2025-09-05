@@ -33,42 +33,9 @@ export default function WelcomePage() {
 
   return (
     <div className="relative flex h-screen w-full flex-col items-center justify-center overflow-hidden bg-background">
-      <div className="absolute inset-0 z-0">
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent" />
-        <motion.div
-          className="absolute inset-0 z-[-1] bg-[radial-gradient(circle_at_50%_50%,_rgba(128,0,128,0.2),_rgba(0,0,0,0)_70%)]"
-          animate={{
-            transform: [
-              'translate(0px, 0px) scale(1)',
-              'translate(20px, -20px) scale(1.1)',
-              'translate(-20px, 20px) scale(0.9)',
-              'translate(0px, 0px) scale(1)',
-            ],
-          }}
-          transition={{
-            duration: 15,
-            repeat: Infinity,
-            ease: 'easeInOut',
-          }}
-        />
-        <motion.div
-          className="absolute inset-0 z-[-2] bg-[radial-gradient(circle_at_20%_80%,_rgba(75,0,130,0.15),_rgba(0,0,0,0)_60%)]"
-          animate={{
-            transform: [
-              'translate(0, 0) scale(1)',
-              'translate(-30px, 10px) scale(1.2)',
-              'translate(30px, -10px) scale(0.8)',
-              'translate(0, 0) scale(1)',
-            ],
-          }}
-          transition={{
-            duration: 20,
-            repeat: Infinity,
-            ease: 'easeInOut',
-            delay: 5,
-          }}
-        />
-      </div>
+      <div className="absolute inset-0 z-0 h-full w-full bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:14px_24px]"></div>
+      <div className="absolute left-0 top-0 z-[-2] h-screen w-screen bg-background bg-[radial-gradient(100%_50%_at_50%_0%,rgba(128,0,128,0.1)_0,rgba(128,0,128,0)_50%,rgba(128,0,128,0)_100%)]"></div>
+
 
       <motion.div
         className="z-10 flex flex-col items-center text-center"
