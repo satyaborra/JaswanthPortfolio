@@ -1,0 +1,33 @@
+import { cn } from "@/lib/utils";
+import { HTMLMotionProps, motion } from 'framer-motion';
+
+interface SectionWrapperProps extends HTMLMotionProps<"section"> { }
+
+export function SectionWrapper({ className, children, ...props }: SectionWrapperProps) {
+
+  const sectionVariants = {
+    hidden: { opacity: 0, y: 50 },
+    visible: {
+      opacity: 1,
+      y: 0,
+      transition: {
+        duration: 0.6,
+        ease: "easeOut",
+        staggerChildren: 0.2
+      }
+    },
+  };
+
+  return (
+    <motion.section
+      className={cn("w-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24", className)}
+      variants={sectionVariants}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.1 }}
+      {...props}
+    >
+      {children}
+    </motion.section>
+  );
+}
